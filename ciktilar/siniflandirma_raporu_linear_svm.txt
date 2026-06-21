@@ -1,0 +1,11 @@
+              precision    recall  f1-score   support
+
+       Mutlu      0.974     0.938     0.955       160
+      Kızgın      0.987     0.975     0.981       160
+       Korku      0.981     0.969     0.975       160
+       Üzgün      0.923     0.975     0.948       160
+      Şaşkın      0.994     1.000     0.997       160
+
+    accuracy                          0.971       800
+   macro avg      0.972     0.971     0.971       800
+weighted avg      0.972     0.971     0.971       800

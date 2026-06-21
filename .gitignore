@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.libs/
+*.egg-info/
+
+# Teslim belgeleri koda dahil değildir (GitHub'a yüklenmez):
+*.docx
+*.pdf
+*.pptx
+
+# Not: veri/ (küçük CSV), model/ ve ciktilar/ repoda TUTULUR ki
+# proje çalıştırılmadan da incelenebilsin / hoca sonuçları görebilsin.

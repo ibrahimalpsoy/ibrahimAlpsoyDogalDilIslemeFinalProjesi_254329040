@@ -1,0 +1,42 @@
+{
+  "dataset": "anilguven/turkish_tweet_emotion_dataset",
+  "n_total": 4000,
+  "n_train": 3200,
+  "n_test": 800,
+  "class_counts": {
+    "mutlu": 800,
+    "kizgin": 800,
+    "korku": 800,
+    "uzgun": 800,
+    "surpriz": 800
+  },
+  "tfidf_params": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_features": 50000,
+    "sublinear_tf": true
+  },
+  "models": [
+    {
+      "name": "Naive Bayes",
+      "accuracy": 0.96,
+      "macro_f1": 0.9599
+    },
+    {
+      "name": "Lojistik Regresyon",
+      "accuracy": 0.9688,
+      "macro_f1": 0.9688
+    },
+    {
+      "name": "Linear SVM",
+      "accuracy": 0.9712,
+      "macro_f1": 0.9713
+    }
+  ],
+  "best_model": "Linear SVM",
+  "best_accuracy": 0.9712,
+  "best_macro_f1": 0.9713
+}
